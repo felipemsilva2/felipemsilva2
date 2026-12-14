@@ -53,4 +53,3 @@ Hoje desenvolvo o **Apex Pro / Ugli Fit**, um SaaS em produção com usuários a
 
 - LinkedIn: [linkedin.com/in/felipemgl](https://linkedin.com/in/felipemgl)
 - E-mail: felipemsilva93@gmail.com
-- Portfólio: [apexpro.fit](https://apexpro.fit)
